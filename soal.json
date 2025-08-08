@@ -1,0 +1,56 @@
+
+[
+    {
+        "pertanyaan": "Yang dimaksud dengan Sistem Operasi",
+        "pilihan": ["A. program sistem yang berguna untuk menginput dan mencetak data ke printer", "B. lapisan dalam sistem komputer yang berada diantara prosesor dan memori", "C. user interface antara pemakai dengan software komputer", "D. manajer atas sumber dan pemakai yang membutuhkan untuk menyelesaikan tugas-tugas mereka"],
+        "jawaban": "D. manajer atas sumber dan pemakai yang membutuhkan untuk menyelesaikan tugas-tugas mereka"
+    },
+    {
+        "pertanyaan": "Tugas dari resource allocator atau resource manager pada Sistem Operasi adalah?",
+        "pilihan": ["A. mengalokasikan sumber daya komputer", "B. mengoperasikan aplikasi komputer", "C. mengontrol hardware komputer", "D. menyimpan program dan data komputer"],
+        "jawaban": "A. mengalokasikan sumber daya komputer"
+    },
+    {
+        "pertanyaan": "I/O controller, disk, printer, keyboard, mouse, webcan, USB merupakan sumber daya hardware komputer yang bersifat",
+        "pilihan": ["A. primer", "B. sekunder", "C. tersier", "D. allocator"],
+        "jawaban": "B. sekunder"
+    },
+    {
+        "pertanyaan": "Sistem komputer secara global terdiri dari empat komponen, yang memiliki fungsi untuk menyelesaikan masalahnya menggunakan komputer adalah",
+        "pilihan": ["A. hardware", "B. sistem operasi", "C. program aplikasi", "D. pemakai"],
+        "jawaban": "D. pemakai"
+    },
+    {
+        "pertanyaan": "komunikasi sistem operasi dengan perangkat I/O ini dapat terlaksana berkat suatu kode program disebut?",
+        "pilihan": ["A. Device driver", "B. Interface hardware", "C. Harddisk controller", "D. I/O controller"],
+        "jawaban": "A. Device driver"
+    },
+    {
+        "pertanyaan": "Definisi sistem operasi sebagai kernel adalah",
+        "pilihan": ["A. program yang terus-menerus running selama komputer dihidupkan", "B. mengatur atau menjaga komputer dan berbagai kejahatan komputer", "C. program yang digunakan untuk mengontrol program yang lainnya", "D. kumpulan program yang mengatur kerja hardware"],
+        "jawaban": "A. program yang terus-menerus running selama komputer dihidupkan"
+    },
+    {
+        "pertanyaan": "Tujuan dari sistem informasi adalah",
+        "pilihan": ["A. sebagai antarmuka antara user dengan hardware", "B. menunjukkan lingkungan dimana seorang user dapat mengeksekusi program-programnya", "C. menyediakan fasilitas sistem operasi", "D. memungkinkan adanya pemakaian bersama hardware maupun data antar user"],
+        "jawaban": "B. menunjukkan lingkungan dimana seorang user dapat mengeksekusi program-programnya"
+    },
+    {
+        "pertanyaan": "Memori dan processor merupakan sumber daya hardware komputer yang bersifat",
+        "pilihan": ["A. primer", "B. sekunder", "C. tersier", "D. allocator"],
+        "jawaban": "A. primer"
+    },
+    {
+        "pertanyaan": "Perangkat I/O driver yang bersifat global adalah ",
+        "pilihan": ["A. generic device driver", "B. interface hardware", "C. harddisk controller", "D. I/O controller"],
+        "jawaban": "A. generic device driver"
+    },
+    {
+        "pertanyaan": "Jika ada seorang programmer mengembangkan aplikasi dengan kumpulan instruksi-intruksi bahasa mesin yang akan mengontrol hardware komputer, maka programmer tersebut membutuhkan suatu aplikasi pemrograman yang disebut",
+        "pilihan": ["A. Utility", "B. Allocator", "C. Program aplikasi", "Desainer S.O"],
+        "jawaban": "A. Utility"
+    } 
+]
+
+
+
